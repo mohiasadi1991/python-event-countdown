@@ -8,7 +8,7 @@ DATE_FORMAT = "%Y-%m-%d %H:%M"
 
 def load_events():
   if not FILE.exists():
-      return []
+      retur []
 
   try:
       return json.loads(FILE.read_text(encoding="utf-8"))
